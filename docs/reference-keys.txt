@@ -29,9 +29,10 @@ fig:unnamed-chunk-57
 fig:unnamed-chunk-59
 fig:unnamed-chunk-61
 fig:unnamed-chunk-62
-fig:unnamed-chunk-63
 fig:unnamed-chunk-64
 fig:unnamed-chunk-65
+fig:unnamed-chunk-66
+fig:unnamed-chunk-67
 GuangZhou-20260418
 GuangZhou-20260418-part1
 GuangZhou-20260418-part2
@@ -207,6 +208,12 @@ XiaMen-20261122-part1
 XiaMen-20261122-part2
 XiaMen-20261122-part4
 XiaMen-20261122-part5
+FoShan-20261205
+FoShan-20261205-part1
+FoShan-20261205-part2
+FoShan-20261205-part3
+FoShan-20261205-part4
+FoShan-20261205-part5
 playlists
 appendix-vcr-2026
 opening-vcr
